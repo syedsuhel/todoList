@@ -49,7 +49,7 @@ const Todo = () => {
                         {todos.map((todo, index) => (
                             <TodoItem
                                 key={index}
-                                text={todo.test}
+                                text={todo.text}
                                 completed={todo.completed}
                                 onDelete={() => deleteTask(index)}
                                 onToggle={() => toggleComplete(index)}
